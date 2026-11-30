@@ -140,6 +140,7 @@ let
     # the FHS ld.so.cache has no libtinfo.so.6 entry. Searching the FHS lib
     # directories by filename fixes it for Editors and their child processes.
     profile = ''
+      export UNITY_NO_AUTH_BROKER=1
       export LD_LIBRARY_PATH="/usr/lib:/usr/lib64''${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
     '';
 
