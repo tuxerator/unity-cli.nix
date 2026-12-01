@@ -92,6 +92,7 @@ let
         at-spi2-core
         pango
         libxcomposite
+        libxrandr
         libxext
         libxdamage
         libxfixes

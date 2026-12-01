@@ -34,6 +34,14 @@
       packages = forEachSystem (
         { pkgs, ... }: {
           unity-cli = pkgs.unity-cli;
+          # flake.nix — in the packages set (see flake.nix:34-39)
+          unity-cli-shell = pkgs.buildFHSEnv (
+            pkgs.unity-cli.passthru.args
+            // {
+              runScript = "bash";
+            }
+          );
+
           default = pkgs.unity-cli;
         }
       );
