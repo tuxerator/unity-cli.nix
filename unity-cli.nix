@@ -9,7 +9,7 @@
 
 let
   pname = "unity-cli";
-  version = "1.1.0";
+  version = "1.3.0";
 
   cliUnwrapped = stdenv.mkDerivation {
     pname = "${pname}-unwrapped";
@@ -18,7 +18,7 @@ let
     src = fetchurl {
       url = "https://public-cdn.cloud.unity3d.com/hub/prod/cli/${version}/unity-linux-x64";
       # From https://public-cdn.cloud.unity3d.com/hub/prod/cli/${version}/latest.json
-      sha256 = "780c785eda7479eed2edb8d151c490bf33b540ebb08972965e8d48263bb68ab0";
+      sha256 = "6b2e2faf63b068d0b46316bf6a98c81fb1402b7b3587f55dd5d70e25f3c38fd0";
     };
 
     dontUnpack = true;
